@@ -1,0 +1,107 @@
+/* === Global Style === */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #25b350 0%, #070fa5 100%);
+    margin: 0;
+    padding: 0;
+}
+
+/* === Container === */
+.container {
+    background-color: #f70505;
+    width: 500px;
+    margin: 40px auto;
+    padding: 25px 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(200, 169, 169, 0.2);
+}
+
+/* === Header === */
+h1 {
+    text-align: center;
+    color: #0f85fa;
+    margin-bottom: 25px;
+}
+
+/* === Fieldset & Legend === */
+fieldset {
+    border: 2px solid #0a0c6e;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    padding: 15px 20px;
+    background-color: #f8f9ff;
+}
+
+legend {
+    font-weight: bold;
+    color: #3c096c;
+    padding: 0 10px;
+}
+
+/* === Labels & Inputs === */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: 500;
+    color: #fc09d0;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #e8f801;
+    margin-top: 5px;
+    box-sizing: border-box;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    border-color: #5e60ce;
+    outline: none;
+    box-shadow: 0 0 4px #11f574;
+}
+
+/* === Radio Buttons === */
+.radio-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 5px;
+}
+
+/* === Buttons === */
+.form-buttons {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.btn, .btn-secondary {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.btn {
+    background-color: #5e60ce;
+    color: white;
+}
+
+.btn:hover {
+    background-color: #4c4fba;
+}
+
+.btn-secondary {
+    background-color: #190202;
+    color: #333;
+}
+
+.btn-secondary:hover {
+    background-color: #9c7a7a;
+}
